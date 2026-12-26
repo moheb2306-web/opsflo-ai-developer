@@ -7,7 +7,12 @@ authors = [
     { name = "moheb2306-web", email = "moheb2306@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "langchain-core>=1.9.6",
+    "langchain-google-genai>=4.5.4",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+]
 
 [project.scripts]
 task-1-intelligent-maintanance-agent = "task_1_intelligent_maintanance_agent:main"
